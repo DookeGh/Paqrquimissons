@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image:
+  url("parquimeto.png");
+  background-color: brown;
+  display: flex;
+  justify-content: center;
+  height: 100hv;
+  margin-top: 100px;
+}
+article{
+    background-color: rgba(255, 255, 255,0.8);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 20px rgb(38, 38, 59);
+    text-align: center;
+    max-width: 500px;
+}
+article h1{
+    margin-bottom: 40px;
+}
+article h2{
+    text-align: left;
+    margin-bottom: 30px;
+    border: 2px solid rgba(0, 0, 0, 0.171);
+    padding: 10px;
+    border-radius: 10px;
+}
+input[type = "number"]{
+    width: 100%;
+    padding: 20px;
+    border: 2px solid rgba(0, 0, 0, 0.171);
+    border-radius: 7px;
+    font-size: 25px;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(38, 38, 59);
+    color: rgba(255, 255, 255,0.8);
+    border-radius: 7px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+button:hover{
+    background-color:rgb(106, 106, 230);
+}
+
+#resolveno{
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 7 px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.sucess{
+    background-color:rgba(123, 123, 233, 0.5);
+    border: 3px solid rgb(1, 1, 136);
+    color: rgb(0, 0, 32)
+}
+.error{
+    background-color:rgba(199, 33, 33, 0.5);
+    border: 3px solid rgb(199, 33, 33);
+    color: rgb(104, 4, 4)  
+}
+
